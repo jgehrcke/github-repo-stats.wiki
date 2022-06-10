@@ -1,5 +1,3 @@
-# Tutorial 
-
 This tutorial covers the simple scenario where data repository and stats repository are the same. See [README](https://github.com/jgehrcke/github-repo-stats#terminology-stats-repository-and-data-repository) for an explanation about these two terms.
 
 ## Step 1: Create personal access token and store it as repository secret
