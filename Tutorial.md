@@ -3,10 +3,10 @@ This tutorial covers the simple scenario where data repository and stats reposit
 ## Step 1: Create personal access token and store it as repository secret
 
 1. Go to https://github.com/settings/tokens.
-2. Press `Generate new token`. Enter your password if prompted.
+2. Press `Generate new token`. Select `New personal access token (classic)` (so you can generate a token without expiration date). Enter your password if prompted.
 3. Add a meaningful note, such as "for the github-repo-stats Action in foo/bar".
-4. Set "no expiration" or a shorter expiration if you know what you are doing.
-5. Add the complete `repo` scope. This is required for reading the traffic statistics API (yes, it would be nice to have a finer-grained scope just for that, but it does not seem to exist) as well as for pushing commits.
+4. Set "no expiration" (or, of course) a shorter expiration if you know what you are doing.
+5. Add the complete `repo` scope. This is required for reading the traffic statistics API  and for pushing commits with the classic API token (when using a fine-grained token make sure it can read visitor stats and push commits).
 6. Press the `Generate token` button, and put the token somewhere safe (I store it in a password manager).
 7. In your data repository (where this Action is supposed to run) go to `Settings -> Secrets -> Actions`. Press the `New repository secret` button.
 9. Set the `Name` field to `GHRS_GITHUB_API_TOKEN` and the `Value` to the token from step (6) above. Press `Add secret`.
